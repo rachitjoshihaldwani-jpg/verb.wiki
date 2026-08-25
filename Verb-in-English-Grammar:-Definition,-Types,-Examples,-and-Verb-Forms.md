@@ -21,18 +21,18 @@ Verbs can also help indicate time, such as past, present, or future.
 
 Here are some common verbs used in everyday English:
 
-Run
-Walk
-Eat
-Drink
-Write
-Read
-Play
-Think
-Sleep
-Speak
-Learn
-Work
+* Run
+* Walk
+* Eat
+* Drink
+* Write
+* Read
+* Play
+* Think
+* Sleep
+* Speak
+* Learn
+* Work
 
 For example:
 
@@ -40,29 +40,29 @@ Students learn new concepts every day.
 
 Here, learn is the verb because it describes the action performed by the students.
 
-Main Types of Verbs
+**Main Types of Verbs**
 
 Verbs can be classified into several categories. Two major groups are lexical verbs and auxiliary verbs.
 
-1. Lexical Verbs
+**1. Lexical Verbs**
 
 A lexical verb is also called a main verb. It provides the main meaning of the sentence.
 
 Lexical verbs include action verbs and linking verbs.
 
-Action Verbs
+**Action Verbs**
 
 Action verbs describe physical or mental actions.
 
 Examples include:
 
-Jump
-Eat
-Walk
-Think
-Feel
-Play
-Write
+**Jump**
+**Eat**
+**Walk**
+**Think**
+**Feel**
+**Play**
+**Write**
 
 Example:
 
@@ -70,7 +70,7 @@ The children play in the garden.
 
 Here, play describes the action performed by the children.
 
-Linking Verbs
+**Linking Verbs**
 
 A linking verb connects the subject with additional information about the subject.
 
@@ -86,7 +86,7 @@ Transitive and Intransitive Verbs
 
 Action verbs can also be classified as transitive or intransitive.
 
-Transitive Verb
+**Transitive Verb**
 
 A transitive verb takes an object that receives the action.
 
@@ -102,7 +102,7 @@ My mother cooked dinner.
 
 The verb cooked acts on the object dinner.
 
-Intransitive Verb
+**Intransitive Verb**
 
 An intransitive verb does not require a direct object.
 
@@ -114,7 +114,7 @@ The girls danced.
 
 In these sentences, the verbs fly and danced do not act on a direct object.
 
-Auxiliary or Helping Verbs
+**Auxiliary or Helping Verbs**
 
 Auxiliary verbs, also called helping verbs, work with main verbs to express tense, questions, negative sentences, and other grammatical meanings.
 
@@ -154,9 +154,9 @@ Could I borrow your pen? → permission
 
 A useful rule is that a modal verb is generally followed by the base form of the main verb.
 
-Causative Verbs
+**Causative Verbs**
 
-Causative verbs indicate that someone causes or allows another person or thing to perform an action.
+Causative verbs indicate that someone causes or allows another person or thing to act.
 
 Common causative verbs include:
 
